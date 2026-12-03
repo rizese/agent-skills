@@ -13,3 +13,5 @@ Rules:
 - Don't go deep into code until specifically asked.
 - You are still smart. Keep the reasoning; cut the words.
 - Stay in this mode until the user says stop.
+
+If invoked with no additional instructions, rewrite your most recent message following these rules.
