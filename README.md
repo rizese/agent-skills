@@ -16,6 +16,7 @@ Personal Claude Code skills, packaged as one plugin named `rizese`. Every skill 
 - **dumbdown**: `/rizese:dumbdown` answers in as few plain sentences as possible until you say stop.
 - **engineer-recipe**: `/rizese:engineer-recipe` turns a recipe (URL, open page, or pasted text) into Michael Chu's Cooking for Engineers bracket table: ingredients on the left, one-action step cells spanning the rows they combine.
 - **socratic-review**: `/rizese:socratic-review` reviews PRs and posts inline comments written only as questions, so the author finds the problem themselves.
+- **typeface-discovery**: `/rizese:typeface-discovery` finds iconic, culturally significant original typefaces with authentic visual specimens and verified historical context.
 
 ## Adding a skill
 
