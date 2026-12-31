@@ -1,6 +1,6 @@
 ---
 name: typeface-discovery
-description: Discover and recommend authentic, culturally significant typefaces for any aesthetic, era, brand, reference image, logo, or design project. Use for font discovery, typography inspiration, identifying typographic traditions, comparing typefaces, or finding original designs behind a visual style. Prioritize iconic originals and established contemporary designs over clones, generic substitutes, and catalog-driven recommendations. Present authentic visual specimens and verified historical context.
+description: Discover iconic, culturally significant original typefaces. Use for font recommendations, typography research, and visual references.
 ---
 
 # Typeface Discovery
